@@ -1,0 +1,11 @@
+[
+  {
+    "id": 10,
+    "firstName": "Anna",
+    "lastName": "Koval",
+    "username": "anna.koval",
+    "password": "secure",
+    "active": true,
+    "specialization": "FITNESS"
+  }
+]

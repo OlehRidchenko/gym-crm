@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "firstName": "Ivan",
+    "lastName": "Petrenko",
+    "username": "ivan.petrenko",
+    "password": "password12",
+    "active": true,
+    "dateOfBirth": "1995-04-10",
+    "address": "Kyiv"
+  }
+]

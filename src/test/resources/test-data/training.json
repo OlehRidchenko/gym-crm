@@ -1,0 +1,11 @@
+[
+  {
+    "trainingId": 100,
+    "traineeId": 1,
+    "trainerId": 10,
+    "name": "Morning Cardio",
+    "type": "CARDIO",
+    "date": "2024-01-15",
+    "duration": "PT1H"
+  }
+]
